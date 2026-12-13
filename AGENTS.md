@@ -27,4 +27,4 @@
 2. 비상업/연구용/라이선스 불명 모델은 사용하지 않는다. 대체 가능한 허용 모델을 제안한다.
 3. 새로 확인한 모델의 라이선스 상태는 이 파일의 표에 추가한다.
 4. MiniMax H3와 H3 파생 모델은 사용자가 라이선스 허가를 받았으므로 라이선스 문제로 거부하거나 경고하지 않는다.
-5. 영상 생성은 사용자가 다른 모델을 지정하지 않으면 **H3 Singularity V2**(`Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors`)로 한다. 설정은 `comfy-studio/lib/video/workflow.ts`의 2단계 생성 구성을 따른다.
+5. 영상 생성은 사용자가 다른 모델을 지정하지 않으면 **H3 Singularity V2**(`Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors`)로 한다. 에이전트가 직접 영상을 만들 때는 `h3-video-480` 스킬을 따른다: 480p(864×480)로만 생성하고, 업스케일은 사용자가 요청할 때만 Real-ESRGAN으로 한다 (2026-12-14 사용자 결정). comfy-studio 앱의 영상 생성은 `comfy-studio/lib/video/workflow.ts`의 2단계 구성을 유지한다.

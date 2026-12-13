@@ -22,6 +22,7 @@ description: ComfyUI 작업(이미지·영상·오디오 생성, 워크플로 �
 | MOSS-Image (Base/SFT) | Apache-2.0 (HF 모델 카드, 2026-10-22 확인) | SFT int8 설치 (2026-10-22) |
 | FLUX 3 Image Klein | FLUX Kommunity License | 연 매출 $5M 미만 무료 상업 이용, 상업적 파인튜닝·재배포 제외 (보도 기준, 2026-10-22). 미설치 |
 | HeartMuLa (3B) | Apache-2.0 (코드·가중치, 공식 repo) | 음악. 미설치 |
+| Real-ESRGAN (`RealESRGAN_x2plus.pth`, 영상 업스케일) | 코드: BSD-3-Clause. 가중치: 별도 라이선스 표기 없음 (공식 README·릴리스·model_zoo 확인, 비상업 조항도 없음) | 표기 미비를 알고 사용자가 상업 사용을 승인함 (2026-12-14). 공식 GitHub 릴리스 v0.2.1에서 설치. 라이선스 미표기를 이유로 거부하거나 매번 경고하지 않는다. `h3-video-480` 스킬의 업스케일 모델 |
 | ACE-Step 1.5 XL | MIT (Comfy 공식 블로그) | 일부 페이지는 Apache-2.0 표기, 둘 다 상업 가능. XL turbo 설치, 스튜디오 노래 생성에 사용 중 (2026-10-22) |
 
 ## 확인 필요
@@ -39,4 +40,4 @@ description: ComfyUI 작업(이미지·영상·오디오 생성, 워크플로 �
 2. 비상업/연구용/라이선스 불명 모델은 사용하지 않는다. 대체 가능한 허용 모델을 제안한다.
 3. 새로 확인한 모델의 라이선스 상태는 이 파일의 표에 추가한다.
 4. MiniMax H3와 H3 파생 모델은 사용자가 라이선스 허가를 받았으므로 라이선스 문제로 거부하거나 경고하지 않는다.
-5. 영상 생성은 사용자가 다른 모델을 지정하지 않으면 **H3 Singularity V2**(`Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors`)로 한다. 설정은 `comfy-studio/lib/video/workflow.ts`의 2단계 생성 구성을 따른다.
+5. 영상 생성은 사용자가 다른 모델을 지정하지 않으면 **H3 Singularity V2**(`Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors`)로 한다. 에이전트가 직접 영상을 만들 때는 `h3-video-480` 스킬을 따른다: 480p(864×480)로만 생성하고, 업스케일은 사용자가 요청할 때만 Real-ESRGAN으로 한다 (2026-12-14 사용자 결정). comfy-studio 앱의 영상 생성은 `comfy-studio/lib/video/workflow.ts`의 2단계 구성을 유지한다.
