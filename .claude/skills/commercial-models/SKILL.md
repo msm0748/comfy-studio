@@ -17,6 +17,7 @@ description: ComfyUI 작업(이미지·영상·오디오 생성, 워크플로 �
 | ACE-Step 1.5 | MIT | 오디오/음악 |
 | MiniMax H3 | 이메일 신청으로 상업 사용 허가 받음 (2026-09-29) | 라이선스 본문은 한국 제외이나 사용자가 별도 허가를 받았으므로 **사용 가능** |
 | MiniMax H3 파생 모델 (H3 Singularity V2, FastH3, H3 Character Swap LoRA V1.5, H3 터보 LoRA 등) | MiniMax 허가 메일 (2026-09-28)이 "MiniMax H3 and MiniMax H3 Works"를 허가, Works는 라이선스 I.7상 Model Derivatives 포함 | 허가 조건은 사용자의 신청 메일 내용 준수. HF의 Apache-2.0 표기는 근거가 아님(III조). Singularity v2 pruned int8은 스튜디오 영상 생성의 유일한 모델, FastH3는 스튜디오에서 제거됨 (2026-10-31). |
+| Steppe-H3-Video (`steppe_h3_video_259M_4step`, latent 업스케일러) | 가중치: MiniMax H3 Community License (HF 카드, H3 파생 → 위 허가에 포함). 노드 코드(ComfyUI-Steppe): MIT | 2026-12-13 비교 테스트 후 삭제: 720p 대체 시 군중 뭉개짐, 1440p 업스케일 시 시간 2배·움직이는 얼굴 왜곡 |
 | SAM 3.1 (인물 교체의 사람 인식용) | Meta SAM License | 원문에 비상업 제한 없음, 다만 상업 이용을 명시하지도 않음. 군사 용도 금지, 배포 시 라이선스 사본 포함 (2026-11-01 원문 확인) |
 | MOSS-Image (Base/SFT) | Apache-2.0 (HF 모델 카드, 2026-10-22 확인) | SFT int8 설치 (2026-10-22) |
 | FLUX 3 Image Klein | FLUX Kommunity License | 연 매출 $5M 미만 무료 상업 이용, 상업적 파인튜닝·재배포 제외 (보도 기준, 2026-10-22). 미설치 |
