@@ -9,6 +9,9 @@ Windows scheduled task: `ComfyUI Auto Start`.
 - Restart: one minute after exit, up to 999 retries; no execution time limit.
 - Existing Cloudflare and website configuration is not changed.
 - Startup can take several minutes while custom nodes initialize.
+- `--reserve-vram 2`: keeps 2 GB of VRAM free for Windows and other apps
+  (DynamicVRAM/aimdo default is only 256 MB). Added 2026-12-13 after an aimdo
+  `VRAM Allocation failed` crash during back-to-back H3 video renders.
 
 Task definition: `ComfyUI-Auto-Start.xml`. Launcher logs: `logs`.
 The launcher uses the existing embedded Python and NVIDIA GPU setup.

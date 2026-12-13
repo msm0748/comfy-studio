@@ -12,7 +12,7 @@ try {
     New-Item -ItemType Directory -Path $logRoot -Force | Out-Null
     $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
     $process = Start-Process -FilePath "$portableRoot\python_embeded\python.exe" `
-        -ArgumentList '-s ComfyUI\main.py --windows-standalone-build --disable-auto-launch --listen 127.0.0.1 --port 8188' `
+        -ArgumentList '-s ComfyUI\main.py --windows-standalone-build --disable-auto-launch --listen 127.0.0.1 --port 8188 --reserve-vram 2' `
         -WorkingDirectory $portableRoot -NoNewWindow -Wait -PassThru `
         -RedirectStandardOutput "$logRoot\comfyui-$stamp.stdout.log" `
         -RedirectStandardError "$logRoot\comfyui-$stamp.stderr.log"
